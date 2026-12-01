@@ -1,0 +1,4 @@
+The cat sat on the mat.
+A dog barked loudly.
+My Cat likes fish.
+concatenate is a long word.
